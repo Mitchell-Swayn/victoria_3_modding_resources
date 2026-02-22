@@ -1,0 +1,20 @@
+# ── Generated palette variants ────────────────────────────────────────────────
+# These subdirectories are produced by scripts/convert_palettes.py and can be
+# regenerated at any time. Excluding them keeps the repo size manageable.
+**/gold/
+**/red/
+**/blue/
+**/purple/
+**/green/
+
+# ── Generated grid composites ─────────────────────────────────────────────────
+# Produced by scripts/generate_icon_grids.py
+_all_icons_grid.png
+
+# ── Base-game DDS assets ──────────────────────────────────────────────────────
+# Raw DDS exports of base-game icons. Very large (~705 MB) and not needed
+# alongside the PNG equivalents.
+victoria3-icons-dds/
+
+# ── macOS metadata ────────────────────────────────────────────────────────────
+.DS_Store
