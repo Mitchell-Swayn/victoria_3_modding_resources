@@ -24,7 +24,7 @@ Check BOM bytes (`efbbbf` expected):
 ```bash
 python3 - <<'PY'
 from pathlib import Path
-p = Path("/Users/mitchellswayn/Documents/Paradox Interactive/Victoria 3/mod/Victoria_3_Tourism/localization/english/0_tourism_l_english.yml")
+p = Path("/Users/mitchellswayn/Documents/Paradox Interactive/Victoria 3/mod/victoria_3_tourism_mod/localization/english/0_tourism_l_english.yml")
 print(p.read_bytes()[:3].hex())
 PY
 ```
@@ -34,7 +34,7 @@ Rewrite with BOM if needed:
 ```bash
 python3 - <<'PY'
 from pathlib import Path
-p = Path("/Users/mitchellswayn/Documents/Paradox Interactive/Victoria 3/mod/Victoria_3_Tourism/localization/english/0_tourism_l_english.yml")
+p = Path("/Users/mitchellswayn/Documents/Paradox Interactive/Victoria 3/mod/victoria_3_tourism_mod/localization/english/0_tourism_l_english.yml")
 text = p.read_text(encoding="utf-8").lstrip("\ufeff")
 p.write_text(text, encoding="utf-8-sig")
 PY
